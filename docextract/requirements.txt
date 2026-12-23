@@ -1,0 +1,13 @@
+rapidocr-onnxruntime
+pillow
+numpy
+pydantic>=2
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
+torch
+transformers
+accelerate
+qwen-vl-utils
